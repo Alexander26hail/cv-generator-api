@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/main/schema.json
+cv:
+  name: "Alexander Véliz Villegas"
+  location: "Santiago, Chile"
+  email: "al.velizv@hotmail.com"
+  phone: "tel:+56998529609"
+  social_networks:
+    - network: LinkedIn
+      username: "alexanderveliz"
+  sections:
+    Resumen Profesional:
+      - "Desarrollador Full-Stack y Backend enfocado en el diseño, construcción y evolución de ecosistemas digitales web. Experiencia comprobable en desarrollo de servicios backend en Go y Node.js, y sólidas bases en JavaScript moderno y TypeScript. Habituado a construir integraciones entre el frontend y servicios backend mediante el desarrollo de APIs RESTful, microservicios y patrones BFF. Acostumbrado al trabajo bajo metodologías ágiles (Scrum), asegurando la calidad del código mediante control de versiones (Git) y CI/CD para generar soluciones de alto rendimiento y escalables."
+    Experiencia Laboral:
+      - company: "Tsoft global"
+        position: "Desarrollador Backend SS"
+        location: "Remoto"
+        start_date: "2022-01"
+        end_date: "present"
+        highlights:
+          - "Desarrollo de servicios, microservicios y componentes backend en Go y TypeScript para proyectos clave de alta complejidad en el sector seguros."
+          - "Construcción de integraciones de ecosistemas digitales mediante APIs REST con servicios de terceros (Salesforce Marketing Cloud, Azure Functions)."
+          - "Participación activa en el ciclo de vida ágil (Scrum), gestión del código con Git y realización de despliegues a través de pipelines de CI/CD en Azure DevOps."
+      - company: "Oopart"
+        position: "Desarrollador Full-Stack"
+        location: "Remoto"
+        start_date: "2021-01"
+        end_date: "2022-01"
+        highlights:
+          - "Desarrollo de la capa frontend y componentes web reutilizables utilizando Angular y TypeScript moderno."
+          - "Diseño, construcción y documentación de APIs RESTful con Swagger y ASP.NET Core, actuando como BFF y middlewares para facilitar integraciones."
+          - "Colaboración en células ágiles con equipos multidisciplinarios (UX, QA, Arquitectura) para generar experiencias digitales accesibles y eficientes."
+      - company: "Banco BCI"
+        position: "Desarrollador Full-Stack"
+        location: "Remoto"
+        start_date: "2020-01"
+        end_date: "2021-01"
+        highlights:
+          - "Desarrollo, mantenimiento y evolución de aplicaciones web internas utilizando JavaScript moderno, Node.js y Angular."
+          - "Participación en proyectos de automatización y mejora continua, proponiendo optimizaciones de performance y mantenibilidad en sistemas críticos."
+    Educación:
+      - institution: "Instituto Profesional Duoc UC"
+        area: "Ingeniería en Informática"
+        start_date: "2017-03"
+        end_date: "2021-12"
+    Habilidades Técnicas:
+      - label: "Lenguajes"
+        details: "Go, TypeScript, JavaScript moderno, Python, C#, SQL"
+      - label: "Frontend"
+        details: "Angular, HTML5/CSS3 (Sólida base en JS/TS para rápida asimilación de ecosistemas React, Next.js, SSR, SSG e ISR)"
+      - label: "Backend"
+        details: "Node.js, Gin Gonic (Go), .NET Core, Desarrollo de APIs REST, Microservicios, BFFs"
+      - label: "Herramientas y Arquitectura"
+        details: "Git, CI/CD, Azure DevOps, Swagger, Arquitecturas Desacopladas, Metodologías Ágiles (Scrum)"
+    Idiomas:
+      - label: "Español"
+        details: "Nativo"
+      - label: "Inglés"
+        details: "Nivel B1 (En perfeccionamiento)"
+design:
+  theme: classic
+  page:
+    size: a4
+    top_margin: 1.2cm
+    bottom_margin: 1.2cm
+    left_margin: 1.5cm
+    right_margin: 1.5cm
+    show_footer: false
+    show_top_note: false
+  section_titles:
+    type: with_partial_line
+locale:
+  language: spanish
